@@ -1,0 +1,28 @@
+{
+  "name": "cobay-automation",
+  "version": "1.0.0",
+  "description": "Automation Testing Project",
+  "main": "index.js",
+  "scripts": {"test": "playwright test",
+"test:api": "playwright test --project=api",
+"test:ui": "playwright test --project=ui",
+"test:e2e": "playwright test --project=e2e",
+"test:debug": "playwright test --ui"},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Luckkya-CB-IN0017/cobay-automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Luckkya-CB-IN0017/cobay-automation/issues"
+  },
+  "homepage": "https://github.com/Luckkya-CB-IN0017/cobay-automation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "dotenv": "^18.0.10"
+  }
+}
